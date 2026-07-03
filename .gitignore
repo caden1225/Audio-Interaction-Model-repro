@@ -1,0 +1,40 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+.eggs/
+*.log
+
+# Virtual environments
+venv/
+.env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model checkpoints and caches
+checkpoints/
+*.safetensors
+*.pth
+*.bin
+*.pt
+.cache/
+
+# Archives
+*.zip
+*.tar.gz
+
+# Runtime generated audio recordings
+**/web/recordings/
+
+# Misc
+.pytest_cache/
